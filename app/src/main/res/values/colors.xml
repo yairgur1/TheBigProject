@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="editor_bg">#FFFFFF</color>
+    <color name="editor_surface">#F5F5F8</color>
+    <color name="editor_surface_variant">#E8E8ED</color>
+    <color name="editor_primary">#6200EE</color>
+    <color name="editor_accent">#FF4081</color>
+    <color name="editor_timeline_bg">#F0F0F5</color>
+    <color name="editor_playhead">#FF1744</color>
+    <color name="editor_track_video">#3F51B5</color>
+    <color name="editor_track_video_clip2">#303F9F</color>
+    <color name="editor_track_audio">#00897B</color>
+    <color name="editor_track_text">#F57C00</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+</resources>
