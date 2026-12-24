@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- נוצר בעזרת AI (Claude) -->
+<resources>
+    <dimen name="captions_preview_height">96dp</dimen>
+</resources>

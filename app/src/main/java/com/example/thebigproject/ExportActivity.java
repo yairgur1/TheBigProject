@@ -1,32 +1,33 @@
+// חלקים בקובץ הזה נוצרו בעזרת AI (Claude)
 package com.example.thebigproject;
 
 import android.os.Bundle;
-import android.view.View;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
 
-import androidx.activity.EdgeToEdge;
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
-
-public class ExportActivity extends AppCompatActivity {
+public class ExportActivity extends BaseActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
-        setContentView(R.layout.activity_export);
-
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+        setupScreen(R.layout.activity_export);
 
         // Click Back button -> Returns to Editor screen
-        View btnBack = findViewById(R.id.btnBack);
-        if (btnBack != null) {
-            btnBack.setOnClickListener(v -> finish());
+        findViewById(R.id.btnBack).setOnClickListener(v -> finish());
+
+        setComingSoon(R.id.btnStartExport, R.string.btn_start_export);
+        setComingSoon(R.id.btnShareVideo, R.string.btn_share_video);
+
+        setupRadioGroup(R.id.rgQuality);
+        setupRadioGroup(R.id.rgFps);
+    }
+
+    // Choosing an option shows its name in a Toast
+    private void setupRadioGroup(int groupId) {
+        RadioGroup group = findViewById(groupId);
+        for (int i = 0; i < group.getChildCount(); i++) {
+            RadioButton option = (RadioButton) group.getChildAt(i);
+            option.setOnClickListener(v -> showToast(getString(R.string.selected, option.getText())));
         }
     }
 }

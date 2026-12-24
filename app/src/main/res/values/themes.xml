@@ -1,8 +1,8 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.TheBigProject" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/editor_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
     </style>
 
     <style name="Theme.TheBigProject" parent="Base.Theme.TheBigProject" />

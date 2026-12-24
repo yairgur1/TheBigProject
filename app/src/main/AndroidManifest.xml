@@ -12,8 +12,9 @@
         android:theme="@style/Theme.TheBigProject">
 
         <activity
-            android:name=".MainActivity"
-            android:exported="true">
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -21,17 +22,12 @@
         </activity>
 
         <activity
-            android:name=".logIn"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize" />
-
-        <activity
-            android:name=".Home"
+            android:name=".MainActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
         <activity
-            android:name=".selectProject"
+            android:name=".ImportActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
@@ -41,7 +37,17 @@
             android:windowSoftInputMode="adjustResize" />
 
         <activity
+            android:name=".CaptionsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
             android:name=".ExportActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".SettingsActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- נוצר בעזרת AI (Claude) -->
+<!-- The colors of dark mode. Android picks this file when the phone is in dark mode. -->
+<resources>
+    <color name="editor_bg">#121216</color>
+    <color name="editor_surface">#1E1E24</color>
+    <color name="editor_surface_variant">#33333D</color>
+    <color name="editor_primary">#7C4DFF</color>
+    <color name="editor_timeline_bg">#1A1A20</color>
+    <color name="text_primary">#F2F2F5</color>
+    <color name="text_secondary">#B0B0BA</color>
+</resources>
